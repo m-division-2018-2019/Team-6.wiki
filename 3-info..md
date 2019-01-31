@@ -1,4 +1,4 @@
-## vedio about all components,circuit diagram and working principles
+## video about all components,circuit diagram and working principles
  https://youtu.be/LEMdf3dL3kY
 
 
