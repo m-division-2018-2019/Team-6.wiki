@@ -15,6 +15,7 @@ https://youtu.be/NJkzNCNUUVs
 
 https://youtu.be/OFkyAZ0g3Gs
 
+
  ### major advantages and disadvantages of braille device
 |advantages|disadvantages|
 |----------|-------------|
