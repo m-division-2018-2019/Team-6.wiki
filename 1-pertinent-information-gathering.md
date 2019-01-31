@@ -1,5 +1,5 @@
 # BRAILLE GENERATOR
-  what is braille ?
+  what is braille translator ?
 
   braille is a system of touch reading and writing for blind persons in  which raised dots represent the letters of the 
   alphabet. Braille also contains equivalents for punctuation marks and provides symbols to show letter grouping.
@@ -8,6 +8,7 @@
    ![](http://news.mit.edu/sites/mit.edu.newsoffice/files/images/2015/MIT-blind-reader-01_0.jpg)
 
 # INVENTION OF BRAILLE LANGUAGE:
+it was invented by-
 ##  Louis Braille (1809-1852)
 
 
