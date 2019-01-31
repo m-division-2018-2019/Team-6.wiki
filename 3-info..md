@@ -1,5 +1,7 @@
 ## video about all components,circuit diagram and working principles
- https://youtu.be/LEMdf3dL3kY
+##  https://youtu.be/LEMdf3dL3kY
+
+![](https://cdn-images-1.medium.com/max/2000/1*8db2h30sYhoHrGn6ZXNYFg.png)
 
 
 
