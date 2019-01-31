@@ -9,11 +9,24 @@
 
 # INVENTION OF BRAILLE LANGUAGE:
 ##  Louis Braille (1809-1852)
+
+
 ![](https://www.google.com/search?rlz=1C1CHZL_enIN807IN807&tbm=isch&q=louis+braille&chips=q:louis+braille,g_1:inventor:NGO4dmqLGYg%3D&usg=AI4_-kQC4syG2G7OlvgknKulQBzjrzzJNg&sa=X&ved=0ahUKEwiv6om3x5jgAhW_gUsFHTBeDi8Q4lYILygE&biw=1366&bih=626&dpr=1#imgrc=EPfUcGCN9ihTIM:)
 
 Louis Braille, a French 12-year-old, who was also blind. And his work changed the world of reading and writing, forever. Louis was from a small town called Coupvray, near Paris—he was born on January 4 in 1809. Louis became blind by accident, when he was 3 years old.
-## BRAILLE
-Six dots. Six bumps. Six bumps in different patterns, like constellations, spreading out over the page. What are they? Numbers, letters, words. Who made this code? None other than Louis Braille, a French 12-year-old, who was also blind. And his work changed the world of reading and writing, forever.                                                                                                                       
+## Braille
+Six dots. Six bumps. Six bumps in different patterns, like constellations, spreading out over the page. What are they? Numbers, letters, words. Who made this code? None other than Louis Braille, a French 12-year-old, who was also blind. And his work changed the world of reading and writing, forever.  
+
+## Description
+For the purposes of this article, the word "inkprint" means text prepared for reading by the eye, whether printed, displayed on a screen, or stored in a computer; "braille" means text prepared for reading by the finger, whether brailled, displayed on an electronic device, or stored in a computer.
+
+Braille translation software or embedded hardware converts inkprint into braille or braille into inkprint. Usually someone has inkprint in a word processor file or at an URL and wants braille. The braille could be sent to a braille embosser to produce physical braille or to an electronic notetaker. Another circumstance is that someone has braille in an electronic braille notetaker that they want to produced in inkprint to be shared with someone who does not read braille.
+
+Braille translation software is usually classified as assistive technology, since the action of the software provides braille for a blind person. Braille translators can be run by people with or without sight.
+
+A braille translator can run on a smartphone, personal computer, network server or (historically) larger mini-computers or mainframes of larger institutions.
+
+Some languages use uncontracted braille, where each letter uses a specific braille character. Uncontracted braille requires manipulation of capitalization, emphasis, numbers, and punctuation. Some languages use contracted braille, where the rules for various braille abbreviations are quite complex. For example, in contracted English braille, the word think (5 letters) is rendered as 3 characters: ⠹⠔⠅(th)(in)k. The use or non-use of these contractions is related to pronunciation. For example, the "th" sign is used in think, but not pothole. Unless properly programmed, a computer might make a mistake that no person would make, such as using the contraction for mother in the word chemotherapy. The most difficult part of producing braille is making the decision of when and when not to use contractions. When people make these decisions it is braille transcription; when computers make these decisions it is braille translation.                                                                                                                     
 
 
 
