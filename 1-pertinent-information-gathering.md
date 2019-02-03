@@ -1,5 +1,5 @@
 # BRAILLE GENERATOR
-  what is braille translator ?
+  what is braille translator or generator ?
 
   braille is a system of touch reading and writing for blind persons in  which raised dots represent the letters of the 
   alphabet. Braille also contains equivalents for punctuation marks and provides symbols to show letter grouping.
