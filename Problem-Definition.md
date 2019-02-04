@@ -4,3 +4,10 @@ rohan,rasheed.hanamanthgouda,subhashini
 ashwin sir
 ### user:
 ashwin sir
+
+
+|this question helps the designer|questions such as|
+|--------------------------------|-----------------|
+|establish client's objectives| |
+|identify constrains||
+|establish functions||
