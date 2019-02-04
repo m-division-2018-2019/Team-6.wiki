@@ -8,6 +8,6 @@ ashwin sir
 
 |this question helps the designer|questions such as|
 |--------------------------------|-----------------|
-|establish client's objectives| |
+|establish client's objectives|1.00 |
 |identify constrains||
 |establish functions||
