@@ -59,19 +59,22 @@ Rank the objectives in order of decreasing value of importance and list is
 4.smooth braille display
 5.transportable
 
-Based on the information gathered through interaction with client,initial survey and completing phase 1.1the problem definition is formulated as follows
+Based on the information gathered through interaction with client,initial survey and completing phase 1.1 the problem definition is formulated as follows
 
 |Problem definition version 1.1|
 |------------------------------|
-|the device is error free,with this the user will be benifited with right information.The device will do quick recognition. Due to quick recognition ,user will not get bored with this device.The device has capability of working automatically along with smooth braille display,which will not hurt user's fingers. 
+|the device is error free,with this the user will be benefited with right information.The device will do quick recognition. Due to quick recognition ,user will not get bored with this device.The device has capability of working automatically along with smooth braille display,which will not hurt user's fingers.| 
 
 1.3 Identify constraints
-1.
-2.
-3.
+1.Size
+2.Weight
+3.Affordable(cost)
+
 
 |Problem definition version 1.2|
 |------------------------------|
+|The device is error free,with this the user will be benefited with right information.The device will do quick recognition. Due to quick recognition ,user will not get bored with this device.The device has capability of working automatically along with smooth braille display,which will not hurt user's fingers.
+Device is small in size and has minimum weight .The device is affordable .| 
 
 
 |Problem definition version 1.3|
