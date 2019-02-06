@@ -32,7 +32,7 @@ step 1:Prepare a list of design objectives
  
 |sl.no|Objectives|
 |-----|----------|
-|01|battery|
+|01|quick recognisation|
 |02|transportable|
 |03|automatic|         
 |04|smooth braille display|
@@ -41,9 +41,9 @@ step 1:Prepare a list of design objectives
 ### 1.2 Priorities the identified design objectives 
 priority among various objectives is set through the technique called pairwise comparison chart(PCC)
 
-|Objectives    |battery|transportable|automatic|      |
+|Objectives    |quick recognisation|transportable|automatic|      |
 |--------------|-------|-------------|---------|------|
-|battery       |
+|quick recognisation|
 |transportable |  
 |automatic     |
 
