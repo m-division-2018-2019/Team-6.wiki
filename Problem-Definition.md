@@ -75,7 +75,10 @@ Based on the information gathered through interaction with client,initial survey
 |------------------------------|
 |The device is error free,with this the user will be benefited with right information.The device will do quick recognition. Due to quick recognition ,user will not get bored with this device.The device has capability of working automatically along with smooth braille display,which will not hurt user's fingers.
 Device is small in size and has minimum weight .The device is affordable .| 
-
+1.3.Identifying Functions
+1.calculator
+2.Recording
+3.Storing
 
 |Problem definition version 1.3|
 |------------------------------|
