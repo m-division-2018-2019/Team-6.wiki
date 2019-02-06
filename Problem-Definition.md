@@ -8,7 +8,7 @@ Ashwin sir
 
 |This question helps the designer|questions such as|
 |--------------------------------|-----------------|
-|Establish client's objectives|1.Do you prefer device with battery or without battery?|
+|Establish client's objectives|1.Do you prefer this device with battery or without battery?|
 |                             |2.Will you carry this device to anywhere?|
 |                             |3.Do you want button/automatic system for on and off?|
 |Identify constraints|1.How much money are you able to invest?|
@@ -16,7 +16,7 @@ Ashwin sir
 |                    |3.                                            |
 |Establish the function|1.Do you want to store the document which you have read?|
 |                      |2.Do you want inbuilt calculator?|
-|                      |3.                               ?|
+|                      |3.do you want to pair this device with any other device?|
 
 
 ### Obtain the information through basic survey and customer interaction and arrive at requirements
@@ -77,7 +77,7 @@ Based on the information gathered through interaction with client,initial survey
 Device is small in size and has minimum weight .The device is affordable .| 
 1.3.Identifying Functions
 1.calculator
-2.Recording
+2.Pairing 
 3.Storing
 
 |Problem definition version 1.3|
