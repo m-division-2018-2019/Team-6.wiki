@@ -36,16 +36,19 @@ step 1:Prepare a list of design objectives
 |02|transportable|
 |03|automatic|         
 |04|smooth braille display|
+|05|error free|
 
 
 ### 1.2 Priorities the identified design objectives 
 priority among various objectives is set through the technique called pairwise comparison chart(PCC)
 
-|Objectives    |quick recognisation|transportable|automatic|      |
-|--------------|-------|-------------|---------|------|
-|quick recognisation|
-|transportable |  
-|automatic     |
+|Objectives           |quick recognisation|transportable|automatic|smooth braille display|error free|
+|--------------       |-------------------|-------------|---------|----------------------|----------|
+|quick recognisation  |
+|transportable        |  
+|automatic            |
+|smoth braille display|
+|error free           |
 
 
 
