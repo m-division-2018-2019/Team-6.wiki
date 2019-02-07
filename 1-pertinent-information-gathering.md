@@ -34,7 +34,7 @@ reference:: https://en.wikipedia.org/wiki/Braille_translator
 
 ## Braille:
 Braille is a tactile writing system used by people who are visually impaired. It is traditionally written with embossed paper. Braille users can read computer screens and other electronic supports using "refreshable braille displays". They can write braille with the original "slate and stylus" or type it on a braille writer, such as a portable braille "notetaker" or computer that prints with a "braille embosser".
-
+![](https://twistedsifter.files.wordpress.com/2018/04/universal-typeface-braille-neue-combines-braille-and-english-characters-by-kosuke-takahashi-3.jpg?w=800&h=600&zoom=2)
 
 ![](![](https://upload.wikimedia.org/wikipedia/commons/4/4a/Plage-braille.jpg))
 ![](https://cdn1.vectorstock.com/i/1000x1000/68/35/braille-alphabet-vector-1226835.jpg)
@@ -54,5 +54,17 @@ A refreshable braille display or braille terminal is an electro-mechanical devic
 
 Mechanism of refreshable display:
 https://en.wikipedia.org/wiki/Refreshable_braille_display#Mechanical_details
+
+
 The base of a refreshable braille display often integrates a pure braille keyboard. Similar to the "Perkins Brailler", the input is performed by two sets of four keys on each side, while output is via a refreshable braille display consisting of a row of "electro-mechanical character cells", each of which can raise or lower a combination of eight round-tipped pins. Other variants exist that use a conventional QWERTY keyboard for input and braille pins for output, as well as input-only and output-only devices.
+
+BRAILLE WRITER (PERKINS braille writer)
+
+The Perkins Brailler is a "braille typewriter" with a key corresponding to each of the six dots of the braille code, a space key, a backspace key, and a line space key. Like a manual typewriter, it has two side knobs to advance paper through the machine and a carriage return lever above the keys. The rollers that hold and advance the paper have grooves designed to avoid crushing the raised dots the brailler creates.
+https://en.wikipedia.org/wiki/Perkins_Brailler
+https://youtu.be/R_whJF0IPpg
+
+
+![](http://www.idsa.org/sites/default/files/benh/Silver-BrailleWriter-web.jpg)
+
 
