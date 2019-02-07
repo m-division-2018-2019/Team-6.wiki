@@ -77,3 +77,43 @@ Electronic notetakers are small, portable devices for storing information with t
 BRAILLE EMBOSSER:
 A braille embosser is an impact printer that renders text as tactile braille cells. Using braille translation software, a document can be embossed with relative ease, making braille production efficient and cost-effective.
 ![](https://images.dlf.org.uk/mee/classes_photos/1257.jpg)
+
+
+Swing Cell Compact::
+https://abledata.acl.gov/product/swing-cell-compact-model-6-78041-00
+
+![](http://www.pathstoliteracy.org/sites/pathstoliteracy.perkinsdev1.org/files/6-78041-00_Swing_Cell_Compact_0.jpg)
+This product from APH helps students understand the relationship between the braille cell and the keys on a braillewriter. Pegs are placed in the holes and a student can swing the cell open to see how the dots line up with the keys of a braillewriter.
+
+
+Slate and Stylus:::
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Slate_and_Stylus_3.jpg/330px-Slate_and_Stylus_3.jpg)
+https://en.wikipedia.org/wiki/Slate_and_stylus
+The slate and stylus are tools used by blind persons to write text that they can read without assistance.Invented by Charles Barbier as the tool for writing night writing, the slate and stylus allow for a quick, easy, convenient and constant method of making embossed printing for Braille character encoding. Prior methods of making raised printing for the blind required a movable type printing press.
+
+
+
+Mountbatten Brailler::
+
+
+
+![](https://upload.wikimedia.org/wikipedia/commons/3/3a/Mountbatten-Brailler.jpg)
+
+
+The Mountbatten Brailler is an electronic machine used to type braille on braille paper. It uses the traditional "braille typewriter keyboard" of the Perkins Brailler with modern technology, giving it a number of additional features such as word processing, audio feedback and embossing. The machine was pioneered and developed at the United Kingdom's Royal National College for the Blind in Hereford by Ernest Bate.
+working of Mountbatten Brailler::
+https://youtu.be/AlHPzAUChGk
+
+# Braille Note-Taking Devices:
+
+PAC Mate:
+https://youtu.be/Nbk67VUtoEI
+
+
+PAC Mate is a personal data assistant (PDA) for people who are blind or visually impaired.  It offers Pocket Word, Internet Explorer, Windows Media Player, and JAWS screen reading software built-in.  A braille display, GPS software, DAISY players, and other applications that work with a mainstream Pocket PC can also be added.
+
+
+Solenoid Driven Mechanical Braille Actuator::
+![](https://i.ytimg.com/vi/LEMdf3dL3kY/maxresdefault.jpg)
+![](https://i.vimeocdn.com/video/437151557_1280x720.jpg)
+video::https://youtu.be/LEMdf3dL3kY
