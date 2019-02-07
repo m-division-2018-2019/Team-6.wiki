@@ -53,10 +53,15 @@ priority among various objectives is set through the technique called pairwise c
 
 
 Rank the objectives in order of decreasing value of importance and list is 
+
 1.error free
+
 2.quick recognition
+
 3.automatic 
+
 4.smooth braille display
+
 5.transportable
 
 Based on the information gathered through interaction with client,initial survey and completing phase 1.1 the problem definition is formulated as follows
