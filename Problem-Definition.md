@@ -6,7 +6,7 @@ Subhashini
 ### client: 
 Ashwin sir
 ### User:
-
+blind people
 
 
 |This question helps the designer|questions such as|
@@ -31,7 +31,7 @@ Ashwin sir
 |2.There are no helpers available|automatic|
 |3.Easy to carry|less weight|
 |4.The device should be affordable to user|limited cost|
-|5.
+|5.The device must sense the document on which the braille to be embossed|effective sensor|
 
 ### Identify client objectives
 step 1:Prepare a list of design objectives
