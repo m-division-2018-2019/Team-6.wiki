@@ -117,3 +117,36 @@ Solenoid Driven Mechanical Braille Actuator::
 ![](https://i.ytimg.com/vi/LEMdf3dL3kY/maxresdefault.jpg)
 ![](https://i.vimeocdn.com/video/437151557_1280x720.jpg)
 video::https://youtu.be/LEMdf3dL3kY
+
+## SHAPE OF BRAILLE DISPLAY:
+Braille dots are required to have a domed or rounded shape.
+
+
+![](http://www.documents.dgs.ca.gov/dsa/images/test/sqdot_142x81.png)
+NOT ACCEPTABLE
+
+
+![](http://www.documents.dgs.ca.gov/dsa/images/test/dodot_142x81.png)
+ACCEPTABLE
+
+
+![](http://www.documents.dgs.ca.gov/dsa/images/test/dodot_142x81.png)
+ACCEPTABLE
+
+
+![](http://www.documents.dgs.ca.gov/dsa/images/test/braillemeas_659x375_test.png)
+
+|MEASUREMENT RANGE|MINIMUM IN INCHES MAXIMUM IN INCHES|
+|-|-|
+
+|Dot base diameter|0.059 (1.5 mm) to 0.063 (1.6mm)|
+|-|-|
+|Distance between two dots in the same cell|0.100 (2.5 mm)|
+|-|-|
+|Distance between corresponding dots in adjacent cells|0.300 (7.6 mm)|
+||--|
+|Dot height|0.025 (0.6 mm) to 0.037 (0.9 mm)|
+|-|-|
+|Distance between corresponding dots from one cell directly below|0.395 (10 mm) to 0.400 (10.2 mm)|
+
+  link::http://www.dgs.ca.gov/dsa/Programs/progAccess/braille.aspx
