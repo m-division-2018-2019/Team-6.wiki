@@ -32,4 +32,22 @@ Some languages use uncontracted braille, where each letter uses a specific brail
                                                                                                                   
 reference:: https://en.wikipedia.org/wiki/Braille_translator
 
+## Braille:
+Braille is a tactile writing system used by people who are visually impaired. It is traditionally written with embossed paper. Braille users can read computer screens and other electronic supports using "refreshable braille displays". They can write braille with the original "slate and stylus" or type it on a braille writer, such as a portable braille "notetaker" or computer that prints with a "braille embosser".
+
+
+https://twistedsifter.files.wordpress.com/2018/04/universal-typeface-braille-neue-combines-braille-and-english-characters-by-kosuke-takahashi-3.jpg?w=800&h=600&zoom=2
+
+
+https://cdn1.vectorstock.com/i/1000x1000/68/35/braille-alphabet-vector-1226835.jpg
+
+https://upload.wikimedia.org/wikipedia/en/thumb/e/ec/Russian_Braille_chart.jpg/220px-Russian_Braille_chart.jpg
+
+ Refreshable braille display:
+        A refreshable braille display or braille terminal is an electro-mechanical device for displaying braille characters, usually by means of round-tipped pins raised through holes in a flat surface. Visually impaired computer users who cannot use a computer monitor can use it to read text output. Speech synthesizers are also commonly used for the same task, and a blind user may switch between the two systems or use both at the same time depending on circumstances. Deafblind computer users may also use refreshable braille displays.
+https://upload.wikimedia.org/wikipedia/commons/4/4a/Plage-braille.jpg
+
+
+Mechanism of refreshable display:
+The base of a refreshable braille display often integrates a pure braille keyboard. Similar to the "Perkins Brailler", the input is performed by two sets of four keys on each side, while output is via a refreshable braille display consisting of a row of "electro-mechanical character cells", each of which can raise or lower a combination of eight round-tipped pins. Other variants exist that use a conventional QWERTY keyboard for input and braille pins for output, as well as input-only and output-only devices.
 
