@@ -3,7 +3,7 @@ Rohan,Rasheed,Hanamanthagoud,Subhashini
 ### client: 
 Ashwin sir
 ### User:
-Ashwin sir
+
 
 
 |This question helps the designer|questions such as|
@@ -11,9 +11,11 @@ Ashwin sir
 |Establish client's objectives|1.Do you prefer this device with battery or without battery?|
 |                             |2.Will you carry this device to anywhere?|
 |                             |3.Do you want button/automatic system for on and off?|
+|                             |4.What time gaps do you want to have while recognition?|
+|                             |5.Whether do you want the square dot or rounded dot braille display?|
 |Identify constraints|1.How much money are you able to invest?|
-|                    |2.The machine should of what size and weight?|
-|                    |3.                                            |
+|                    |2.The machine should be of what size?|
+|                    |3.How much the device should weigh?|
 |Establish the function|1.Do you want to store the document which you have read?|
 |                      |2.Do you want inbuilt calculator?|
 |                      |3.do you want to pair this device with any other device?|
@@ -33,7 +35,7 @@ step 1:Prepare a list of design objectives
  
 |sl.no|Objectives|
 |-----|----------|
-|01|quick recognisation|
+|01|quick recognition|
 |02|transportable|
 |03|automatic|         
 |04|smooth braille display|
