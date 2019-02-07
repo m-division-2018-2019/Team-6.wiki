@@ -68,3 +68,12 @@ https://youtu.be/R_whJF0IPpg
 ![](http://www.idsa.org/sites/default/files/benh/Silver-BrailleWriter-web.jpg)
 
 
+ELECTRONIC NOTETAKERS:
+http://www.afb.org/ProdBrowseCatResults.aspx?CatID=47
+Electronic notetakers are small, portable devices for storing information with the use of braille or typewriter keyboards. The stored information may be accessed through a built-in speech synthesizer, a braille display, or both.
+![](https://store.humanware.com/media/catalog/product/cache/3/image/9df78eab33525d08d6e5fb8d27136e95/b/r/braillenote_touch_angle-google1.jpg)
+
+
+BRAILLE EMBOSSER:
+A braille embosser is an impact printer that renders text as tactile braille cells. Using braille translation software, a document can be embossed with relative ease, making braille production efficient and cost-effective.
+![](https://images.dlf.org.uk/mee/classes_photos/1257.jpg)
