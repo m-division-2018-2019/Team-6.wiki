@@ -25,7 +25,8 @@ Ashwin sir
 |1.No longer power transportation available|battery|
 |2.There are no helpers available|automatic|
 |3.Easy to carry|less weight|
-|4.             |          |
+|4.The device should be affordable to user|limited cost|
+|5.
 
 ### Identify client objectives
 step 1:Prepare a list of design objectives
