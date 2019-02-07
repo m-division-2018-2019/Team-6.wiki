@@ -48,11 +48,11 @@ Braille is a tactile writing system used by people who are visually impaired. It
 ![](https://upload.wikimedia.org/wikipedia/commons/4/4a/Plage-braille.jpg)
 
 
-https://en.wikipedia.org/wiki/Refreshable_braille_display#Mechanical_details
+
 
 A refreshable braille display or braille terminal is an electro-mechanical device for displaying braille characters, usually by means of round-tipped pins raised through holes in a flat surface. Visually impaired computer users who cannot use a computer monitor can use it to read text output. Speech synthesizers are also commonly used for the same task, and a blind user may switch between the two systems or use both at the same time depending on circumstances. 
 
 Mechanism of refreshable display:
-
+https://en.wikipedia.org/wiki/Refreshable_braille_display#Mechanical_details
 The base of a refreshable braille display often integrates a pure braille keyboard. Similar to the "Perkins Brailler", the input is performed by two sets of four keys on each side, while output is via a refreshable braille display consisting of a row of "electro-mechanical character cells", each of which can raise or lower a combination of eight round-tipped pins. Other variants exist that use a conventional QWERTY keyboard for input and braille pins for output, as well as input-only and output-only devices.
 
