@@ -99,5 +99,6 @@ Device is small in size and has minimum weight .The device is affordable.|
 |Problem definition version 1.3|
 |------------------------------|
 |The device is error free,with this the user will be benefited with right information.The device will do quick recognition. Due to quick recognition ,user will not get bored with this device.The device has capability of working automatically along with smooth braille display,which will not hurt user's fingers.
-Device is small in size and has minimum weight .The device is affordable.The device should have extra functions like calculator and pairing,storing ability.|
+Device is small in size and has minimum weight .The device is affordable.
+The device should have extra functions like calculator and pairing,storing ability.|
 
