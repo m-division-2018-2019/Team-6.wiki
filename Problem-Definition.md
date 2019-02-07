@@ -74,15 +74,18 @@ Based on the information gathered through interaction with client,initial survey
 |the device is error free,with this the user will be benefited with right information.The device will do quick recognition. Due to quick recognition ,user will not get bored with this device.The device has capability of working automatically along with smooth braille display,which will not hurt user's fingers.| 
 
 1.3 Identify constraints
+
 1.Size
+
 2.Weight
+
 3.Affordable(cost)
 
 
 |Problem definition version 1.2|
 |------------------------------|
 |The device is error free,with this the user will be benefited with right information.The device will do quick recognition. Due to quick recognition ,user will not get bored with this device.The device has capability of working automatically along with smooth braille display,which will not hurt user's fingers.
-Device is small in size and has minimum weight .The device is affordable .| 
+Device is small in size and has minimum weight .The device is affordable.| 
 1.3.Identifying Functions
 1.calculator
 2.Pairing 
@@ -90,5 +93,6 @@ Device is small in size and has minimum weight .The device is affordable .|
 
 |Problem definition version 1.3|
 |------------------------------|
-
+|The device is error free,with this the user will be benefited with right information.The device will do quick recognition. Due to quick recognition ,user will not get bored with this device.The device has capability of working automatically along with smooth braille display,which will not hurt user's fingers.
+Device is small in size and has minimum weight .The device is affordable.The device should have extra functions like calculator and pairing,storing ability.|
 
