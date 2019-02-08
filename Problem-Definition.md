@@ -93,9 +93,9 @@ Device is small in size and has minimum weight .The device is affordable.|
 
 1.Pairing 
 
-2.translating
+2.reading
 
-3.reading
+3.translating
 
 
 
