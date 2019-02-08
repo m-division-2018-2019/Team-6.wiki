@@ -19,9 +19,8 @@ blind people
 |Identify constraints|1.How much money are you able to invest?|
 |                    |2.The machine should be of what size?|
 |                    |3.How much the device should weigh?|
-|Establish the function|1.?|
-|                      |2.?|
-|                      |3.do you want to pair this device with any other device?|
+|Establish the function|1.do you want any extra features?|
+|                      |2.do you want to pair this device with any other device?|
 
 
 ### Obtain the information through basic survey and customer interaction and arrive at requirements
