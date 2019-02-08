@@ -91,11 +91,11 @@ Device is small in size and has minimum weight .The device is affordable.|
 
 1.3.Identifying Functions
 
-1.reading
+1.translating
 
-2.translating
+2.Pairing 
 
-3.Pairing 
+3.reading
 
 
 
