@@ -91,9 +91,9 @@ Device is small in size and has minimum weight .The device is affordable.|
 
 1.3.Identifying Functions
 
-1.translating
+1.Pairing 
 
-2.Pairing 
+2.translating
 
 3.reading
 
