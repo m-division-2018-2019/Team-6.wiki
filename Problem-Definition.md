@@ -39,7 +39,7 @@ step 1:Prepare a list of design objectives
 |sl.no|Objectives|
 |-----|----------|
 |01|quick recognition|
-|02|transportable|
+|02|portable|
 |03|automatic|         
 |04|smooth braille display|
 |05|error free|
@@ -48,10 +48,10 @@ step 1:Prepare a list of design objectives
 ### 1.2 Priorities the identified design objectives 
 priority among various objectives is set through the technique called pairwise comparison chart(PCC)
 
-|Objectives           |quick recognition|transportable|automatic|smooth braille display|error free|score|
+|Objectives           |quick recognition|portable|automatic|smooth braille display|error free|score|
 |--------------       |-------------------|-------------|---------|----------------------|----------|-----|
 |quick recognition  |***|1|0|1|0|2|
-|transportable        |0|***|0|0|0|0|  
+|portable        |0|***|0|0|0|0|  
 |automatic            |1|1|***|0|0|2|
 |smooth braille display|0|1|1|***|0|2|
 |error free           |1|1|1|1|***|4|
@@ -68,7 +68,7 @@ Rank the objectives in order of decreasing value of importance and list is
 
 4.smooth braille display
 
-5.transportable
+5.portable
 
 Based on the information gathered through interaction with client,initial survey and completing phase 1.1 the problem definition is formulated as follows
 
