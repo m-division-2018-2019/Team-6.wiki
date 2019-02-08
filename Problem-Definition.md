@@ -11,8 +11,8 @@ blind people
 
 |This question helps the designer|questions such as|
 |--------------------------------|-----------------|
-|Establish client's objectives|1.Do you prefer this device with battery or without battery?|
-|                             |2.Will you carry this device to anywhere?|
+|Establish client's objectives|1.Do you prefer the device with battery or without battery?|
+|                             |2.Will you carry this device anywhere?|
 |                             |3.Do you want button/automatic system for on and off?|
 |                             |4.What time gaps do you want to have while recognition?|
 |                             |5.Whether do you want the square dot or rounded dot braille display?|
