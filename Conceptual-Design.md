@@ -8,10 +8,10 @@
 Task 2.2: Inputs and outputs of the system and represent black box model
 
 
-| inputs  |outputs|
+| Inputs  |Outputs|
 
-|1.
+|1.Voice command |braille display
 
-|2.
+|2.Power supply| notification
 
-|3.
+|3.Command buttons|switching wards
