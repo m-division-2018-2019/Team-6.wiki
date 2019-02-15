@@ -5,8 +5,13 @@
 
 
 
+
+
 Task 2.2: Inputs and outputs of the system and represent black box model
 
+
+
+|---------|-------|
 
 | Inputs  |Outputs|
 
@@ -14,4 +19,11 @@ Task 2.2: Inputs and outputs of the system and represent black box model
 
 |2.Power supply| notification
 
-|3.Command buttons|switching wards
+|3.Command buttons|
+
+
+
+
+
+
+
