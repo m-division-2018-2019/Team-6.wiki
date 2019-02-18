@@ -17,9 +17,9 @@ Task 2.2: Inputs and outputs of the system and represent black box model
 
 | Inputs  |Outputs|
 |---------|-------|
-|1.Voice command |braille display|
-|2.Power supply| notification|
-|3.Command buttons||
+|1.Voice command |notification|
+|2.Power supply| |converted to braille |
+|3.Command buttons||time lap functioning|
 
 
 
@@ -34,8 +34,7 @@ Task 2.3: List the functions of the system
 
 |functions|
 |---------|
-|1..|
-|3.Recognize letters.|
-|4.Recognize voice and convert it into braille.|
-|5.Recheck that recognized text is correct or not.|
-|7.Machine should recognize edge of page and space.|
+|1.Accepting the input .|
+|2.Recognize letters and convert it into braille.|
+|3.Recognize voice and convert it into braille.|
+
