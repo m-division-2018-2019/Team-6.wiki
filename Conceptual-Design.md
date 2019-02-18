@@ -48,3 +48,13 @@ The device should pair with mobile,read and translate the given input into brail
 
 ## FUNCTIONAL TREE
 ![](https://user-images.githubusercontent.com/47137953/52967396-d1202d00-335e-11e9-83d2-66eba376d436.png)
+
+## BEHAVIOUR TABLE
+
+
+
+
+
+
+## MORPHOLOGICAL CHART
+|FUNCTION NAME||MEANS 1|MEANS 2| MEANS 3|MEANS 4|
