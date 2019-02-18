@@ -51,9 +51,13 @@ The device should pair with mobile,read and translate the given input into brail
 
 ## BEHAVIOUR TABLE
 
-
-
-
+|SL.NO|ACTION|SYSTEM BEHAVIOUR|
+|-----|------|----------------|
+|1    |TURNING ON THE MACHINE|---  |
+|2    |GIVE INPUT TO MACHINE|TRANSLATING|
+|3    |                  |NOTIFICATION LIGHT|
+|4    |PUT FINGER ON BRAILLE BOARD|MOVEMENT OF SOLENOIDS|
+|5    |READING |           |
 
 
 ## MORPHOLOGICAL CHART
