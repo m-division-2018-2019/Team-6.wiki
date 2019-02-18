@@ -44,3 +44,7 @@ The device should pair with mobile,read and translate the given input into brail
 
 ## GLASS BOX REPRESENTATION
 ![](https://user-images.githubusercontent.com/47137953/52962351-e5116200-3351-11e9-871e-3090aae0845f.png)
+
+
+
+![](https://user-images.githubusercontent.com/47137953/52967396-d1202d00-335e-11e9-83d2-66eba376d436.png)
