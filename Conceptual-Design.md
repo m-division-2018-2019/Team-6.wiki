@@ -57,4 +57,5 @@ The device should pair with mobile,read and translate the given input into brail
 
 
 ## MORPHOLOGICAL CHART
-|FUNCTION NAME||MEANS 1|MEANS 2| MEANS 3|MEANS 4|
+|FUNCTION NAME| MEANS 1|MEANS 2| MEANS 3|MEANS 4|
+|-------------|--------|-------|--------|-------|
