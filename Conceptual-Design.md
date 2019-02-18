@@ -23,7 +23,7 @@ Task 2.2: Inputs and outputs of the system and represent black box model
 
 
 
-
+![](https://user-images.githubusercontent.com/47137953/52962608-8a2c3a80-3352-11e9-944e-99ac55c0d0f2.png)
 
 
 
@@ -40,4 +40,3 @@ Task 2.3: List the functions of the system
 
 
 ![](https://user-images.githubusercontent.com/47137953/52962351-e5116200-3351-11e9-871e-3090aae0845f.png)
-![](https://user-images.githubusercontent.com/47137953/52962608-8a2c3a80-3352-11e9-944e-99ac55c0d0f2.png)
