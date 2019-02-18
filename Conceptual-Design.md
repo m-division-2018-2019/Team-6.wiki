@@ -55,9 +55,19 @@ The device should pair with mobile,read and translate the given input into brail
 |-----|------|----------------|
 |1    |TURNING ON THE MACHINE|---  |
 |2    |GIVE INPUT TO MACHINE|TRANSLATING|
-|3    |                  |NOTIFICATION LIGHT|
+|3    |       ---           |NOTIFICATION LIGHT|
 |4    |PUT FINGER ON BRAILLE BOARD|MOVEMENT OF SOLENOIDS|
-|5    |READING |           |
+|5    |READING |       ---    |
+
+## TRANSLATING
+Input through PC.
+
+PC to  arduino.
+
+Arduino to (bread board+L293D motor driver)
+
+(bread board+L293D motor driver) to solenoid or actuators
+
 
 
 ## MORPHOLOGICAL CHART
