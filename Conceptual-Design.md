@@ -22,7 +22,7 @@ Task 2.2: Inputs and outputs of the system and represent black box model
 |3.Command buttons||time lap functioning|
 
 
-
+BLACK BOX REPRESENTATION
 ![](https://user-images.githubusercontent.com/47137953/52962608-8a2c3a80-3352-11e9-944e-99ac55c0d0f2.png)
 
 
@@ -38,5 +38,5 @@ Task 2.3: List the functions of the system
 |2.Recognize letters and convert it into braille.|
 |3.Recognize voice and convert it into braille.|
 
-
+FUNCTIONS CHART
 ![](https://user-images.githubusercontent.com/47137953/52962351-e5116200-3351-11e9-871e-3090aae0845f.png)
