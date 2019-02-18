@@ -38,3 +38,5 @@ Task 2.3: List the functions of the system
 |2.Recognize letters and convert it into braille.|
 |3.Recognize voice and convert it into braille.|
 
+
+![](https://user-images.githubusercontent.com/47137953/52962351-e5116200-3351-11e9-871e-3090aae0845f.png)
