@@ -10,9 +10,7 @@ The device should pair with mobile,read and translate the given input into brail
 
 
 
-## Task 2.2: Inputs and outputs of the system and represent black box model
-
-
+## Task 2.2: Inputs and outputs of the system and represent black box mode
 
 
 | Inputs  |Outputs|
