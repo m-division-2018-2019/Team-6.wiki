@@ -85,12 +85,21 @@ Mean 3:
 ![](https://github.com/m-division-2018-2019/Team-6/commit/ab61feaa90a5b1a55b2ad40795f3327e53fa4115)
 
 
+Mean 1
+
+
 
 ![ex 01](https://user-images.githubusercontent.com/47137953/52994505-a2d93680-33cc-11e9-9872-736ab43ec70e.jpeg)
+![s 4](https://user-images.githubusercontent.com/47137953/52995411-69ee9100-33cf-11e9-8656-d768f9bc7cde.jpeg)
 
 
+Mean 2
 
 ![ex 2](https://user-images.githubusercontent.com/47137953/52993949-cc915e00-33ca-11e9-87c3-c537c5867e80.jpeg)
+
+
+Mean 3
+
 
 ![e x0 3](https://user-images.githubusercontent.com/47137953/52994310-fac36d80-33cb-11e9-8f24-315af33467c9.jpeg)
 
