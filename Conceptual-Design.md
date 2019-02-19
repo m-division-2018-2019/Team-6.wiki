@@ -71,7 +71,7 @@ Arduino to (bread board+L293D motor driver)
 ## MORPHOLOGICAL CHART
 |FUNCTION NAME| MEANS 1|MEANS 2| MEANS 3|MEANS 4|
 |-------------|--------|-------|--------|-------|
-
+|1.Input      |
 ![](https://github.com/m-division-2018-2019/Team-6/commit/ab61feaa90a5b1a55b2ad40795f3327e53fa4115)
 
 
