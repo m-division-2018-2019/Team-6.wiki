@@ -16,8 +16,8 @@ The device should pair with mobile,read and translate the given input into brail
 | Inputs  |Outputs|
 |---------|-------|
 |1.Voice command |notification|
-|2.Power supply| |converted to braille |
-|3.Command buttons||time lap functioning|
+|2.Power supply|converted to braille |
+|3.Command buttons|time lap functioning|
 
 
 
