@@ -74,6 +74,7 @@ Arduino to (bread board+L293D motor driver)
 
 ![](https://github.com/m-division-2018-2019/Team-6/commit/ab61feaa90a5b1a55b2ad40795f3327e53fa4115)
 
-![ex 1](https://user-images.githubusercontent.com/47137953/52993836-702e3e80-33ca-11e9-9f6f-156a1ea669eb.jpeg)
 
 ![ex 2](https://user-images.githubusercontent.com/47137953/52993949-cc915e00-33ca-11e9-87c3-c537c5867e80.jpeg)
+
+![ex 3](https://user-images.githubusercontent.com/47137953/52994017-07939180-33cb-11e9-97f5-b57ef00a369d.jpeg)
