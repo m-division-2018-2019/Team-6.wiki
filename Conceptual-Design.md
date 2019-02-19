@@ -69,9 +69,14 @@ Arduino to (bread board+L293D motor driver)
 
 
 ## MORPHOLOGICAL CHART
-|FUNCTION NAME| MEANS 1|MEANS 2| MEANS 3|MEANS 4|
-|-------------|--------|-------|--------|-------|
-|1.Input      |
+|FUNCTION NAME| MEANS 1|MEANS 2| MEANS 3|
+|-------------|--------|-------|--------|
+|1.Input      |text    |text+voice|text+voice|
+|2.power supply|battery|plug and use|battery|
+|3.Output      |braille display|braille display|braille display|
+|4.shape   |card board|box   |bottle|
+
+
 ![](https://github.com/m-division-2018-2019/Team-6/commit/ab61feaa90a5b1a55b2ad40795f3327e53fa4115)
 
 
