@@ -11,6 +11,8 @@ CIRCUIT DIAGRAM:
 FLOW CHART:
 
 
+![](![FLOW CHART EXPLORATION](https://user-images.githubusercontent.com/47137777/54386234-82945300-46be-11e9-8021-9acdfd57f309.PNG))
+
 
 
 
