@@ -8,5 +8,10 @@ VIRTUAL MODELS:
 CIRCUIT DIAGRAM:
 ![circuit1](https://user-images.githubusercontent.com/47137777/54385883-b0c56300-46bd-11e9-8932-165a634b0bbf.PNG)
 
+FLOW CHART:
+
+
+
+
 
 
