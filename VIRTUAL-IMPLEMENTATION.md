@@ -16,4 +16,10 @@ FLOW CHART:
 
 
 
+SUB-SYSTEM 1:
+![](![1 FLOW CHART SUB SYSTEM 1](https://user-images.githubusercontent.com/47137777/54386362-c4bd9480-46be-11e9-86c6-a2706ee11a1a.PNG))
+
+
+
+
 
