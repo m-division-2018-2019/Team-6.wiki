@@ -23,4 +23,6 @@ SUB-SYSTEM 2:
 ![](![2 SUB SYSTEM](https://user-images.githubusercontent.com/47137777/54386447-fafb1400-46be-11e9-98b4-031cf7bb091f.PNG))
 
 
+BILL OF MATERIALS:
+![MATERIAL BILL](https://user-images.githubusercontent.com/47137777/54390174-dd7e7800-46c7-11e9-9638-cd105548d532.PNG)
 
