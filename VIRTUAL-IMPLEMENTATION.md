@@ -24,6 +24,6 @@ SUB-SYSTEM 2:
 
 
 BILL OF MATERIALS:
-![bill](https://user-images.githubusercontent.com/47137777/54539713-a4dae900-49bc-11e9-9b14-bcf4384bc12c.PNG)
+
 
 
