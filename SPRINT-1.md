@@ -21,4 +21,4 @@ PROGRAM :
 
 
 
-SUBSYSTEM PHOTO :![](file:///home/arun/Downloads/IMG-20190419-WA0009.jpg)
+SUBSYSTEM PHOTO :image.png	
