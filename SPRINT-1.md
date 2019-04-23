@@ -21,4 +21,4 @@ PROGRAM :
 
 
 
-SUBSYSTEM PHOTO :image.png	
+SUBSYSTEM PHOTO :	
