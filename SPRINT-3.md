@@ -12,6 +12,7 @@ FABRICATION PLAN :
 
 
 INTERACTION ASPECT DETAILS :
+
 |SENDING DATA SUB SYSTEM|BRAILLE DISPLAY SUB SYSTEM|
 |-----------------------|--------------------------|
 |DATA INTERACTION|1|
@@ -28,3 +29,4 @@ PROGRAM :
 
 
 SUBSYSTEM PHOTO :	
+![OURT](https://user-images.githubusercontent.com/47137777/56680967-f0806100-66e5-11e9-8930-a43c5328f381.jpg)
