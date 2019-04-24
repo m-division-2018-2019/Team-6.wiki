@@ -10,6 +10,8 @@ FABRICATION PLAN :
 
 OUTER CASE:
 
+![Capture](https://user-images.githubusercontent.com/47137777/56688044-4f010b80-66f5-11e9-8d81-3e0896904069.PNG)
+
 WORKING PROCESS:
 
 ![BRAILLE  333](https://user-images.githubusercontent.com/47137777/56687917-f16cbf00-66f4-11e9-9a04-abb7703f3b85.PNG)
