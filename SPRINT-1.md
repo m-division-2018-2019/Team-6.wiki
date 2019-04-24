@@ -7,6 +7,7 @@ SUBSYSTEM NAME : THE BRAILLE DISPLAY
 
 
 FABRICATION PLAN :
+    ![SUB SYSTEM 1](https://user-images.githubusercontent.com/47137777/56678121-95e40680-66df-11e9-9b57-2b946229c4eb.PNG)
 
 
 
