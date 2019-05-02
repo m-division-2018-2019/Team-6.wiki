@@ -7,6 +7,9 @@
 
 ### Flow chart of entire system
 
+![FLOWCHART ASSEMBLY](https://user-images.githubusercontent.com/47137777/57062981-810b0280-6cdf-11e9-9641-89556e0315f8.PNG)
+
+
 
 
 
