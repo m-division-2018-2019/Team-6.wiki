@@ -15,6 +15,11 @@ CIRCUIT DIAGRAM
 ![circuit1](https://user-images.githubusercontent.com/47137777/57142671-c4966700-6dda-11e9-9026-f9a408e35857.PNG)
 
 
+BILL OF MATERIALS
+
+
+
+![snipping](https://user-images.githubusercontent.com/47137777/57143632-e7297f80-6ddc-11e9-9de8-83666056cd79.PNG)
 
 
 
